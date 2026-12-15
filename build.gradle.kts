@@ -13,5 +13,6 @@ rootProject.plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlu
     rootProject.extensions.getByType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnRootExtension>().apply {
         resolution("node-forge", "^1.4.0")
         resolution("http-proxy-middleware", "^2.0.10")
+        resolution("cross-spawn", "^7.1.1")
     }
 }
